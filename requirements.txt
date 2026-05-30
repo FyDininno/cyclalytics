@@ -1,0 +1,5 @@
+# Core dependencies. Installing ultralytics also pulls in torch, torchvision and numpy.
+ultralytics>=8.3
+opencv-python>=4.9
+scipy>=1.11
+huggingface_hub>=0.24

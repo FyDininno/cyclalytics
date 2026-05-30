@@ -1,0 +1,10 @@
+# One-command conda setup:  conda env create -f environment.yml
+# Then:                      conda activate cyclalytics
+name: cyclalytics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -r requirements.txt
